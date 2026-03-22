@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#B71C1C"
+    android:padding="36dp">
+
+    <!-- Lock icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔒"
+        android:textSize="88sp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- FOCUS MODE title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FOCUS MODE"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Slot name -->
+    <TextView
+        android:id="@+id/tvFocusSlot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Slot 1"
+        android:textSize="20sp"
+        android:textColor="#FFCDD2"
+        android:gravity="center"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Countdown timer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Time remaining"
+        android:textSize="14sp"
+        android:textColor="#EF9A9A"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvCountdown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="30:00"
+        android:textSize="54sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Blocked app notice -->
+    <TextView
+        android:id="@+id/tvBlockedApp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="App blocked"
+        android:textSize="15sp"
+        android:textColor="#FFCDD2"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#C62828"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Rule summary -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="All apps are blocked during focus time.\nOnly phone calls are permitted."
+        android:textSize="14sp"
+        android:textColor="#EF9A9A"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Open Phone button -->
+    <Button
+        android:id="@+id/btnOpenPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📞  Open Phone / Make a Call"
+        android:textSize="16sp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#B71C1C"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <!-- End focus early -->
+    <Button
+        android:id="@+id/btnEndFocus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="End Focus Session Early"
+        android:textSize="13sp"
+        android:backgroundTint="#7F0000"
+        android:textColor="#FFCDD2" />
+
+</LinearLayout>

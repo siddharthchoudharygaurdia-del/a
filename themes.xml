@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ScheduleAlarm" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorPrimaryDark">#0D1560</item>
+        <item name="colorAccent">#42A5F5</item>
+    </style>
+    <style name="Theme.ScheduleAlarm.Fullscreen" parent="Theme.ScheduleAlarm">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
